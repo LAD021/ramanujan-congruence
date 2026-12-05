@@ -1,0 +1,15 @@
+name = "ramanujan_congruence"
+defaultTargets = ["RamanujanCongruence"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[require]]
+name = "RogersRamanujan"
+git = "https://github.com/AxiomMath/RogersRamanujan"
+rev = "dd2ad2fe532b84a189812a30e3d3aec15a87eb60"
+
+[[lean_lib]]
+name = "RamanujanCongruence"
