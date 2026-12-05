@@ -85,3 +85,19 @@ conclusion drawn from grepping for invented lemma names). Treat it accordingly:
 - G. H. Hardy and E. M. Wright, *An Introduction to the Theory of Numbers*,
   Theorem 359.
 - B. C. Berndt, *Number Theory in the Spirit of Ramanujan*, Chapter 4.
+## How this was made
+
+| Role | Who |
+|---|---|
+| Model | **DeepSeek `deepseek-v4.1-flash`** |
+| Agent harness | **DeepSeek Harness (DSH)** desktop |
+| Human | set the goal, chose the direction each round, rejected wrong paths, and supplied the methodology ("look at the statement first") |
+
+The full trajectory, **including every dead end and mistake**, is in
+[`docs/ai-trajectory.md`](docs/ai-trajectory.md). It records the five failed routes for
+transferring the two-variable identity to `Z[X]`, the wrong turn that cost the most time
+(concluding a route was unavailable by grepping for lemma names that were invented), and
+two verification scripts that were silently skipping work while printing PASS.
+
+If you are using AI to formalise something, the section worth reading is the pitfall
+inventory: it is organised by cost, not by success.
